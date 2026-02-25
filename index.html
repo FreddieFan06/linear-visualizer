@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linear Transformation Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="matrix-container">
+    <div>
+        <div class="matrix-label">Target Matrix</div>
+        <div id="matrixDisplay" class="matrix"></div>
+    </div>
+    
+    <div id="inverseWrapper" style="display:none;">
+        <div class="matrix-label">Inverse Matrix</div>
+        <div id="inverseDisplay" class="matrix"></div>
+    </div>
+</div>
+
+<div id="detDisplay" style="display:none; color:#ff0; font-family:monospace; font-size:16px; margin-bottom:15px; margin-left:20px;"></div>
+
+<div class="main">
+    <h2>Linear Transformation Visualizer</h2>
+    <canvas id="canvas" width="700" height="650"></canvas>
+
+    <div class="controls">
+        <div class="t-control">
+            t: <span id="tValue">0.00</span><br>
+            <input type="range" id="slider" min="0" max="1" step="0.01" value="0">
+        </div>
+
+        <div class="checkbox-row">
+            <label><input type="checkbox" id="snapToggle"> Snap To Grid</label>
+            <label><input type="checkbox" id="mode3D"> 3D Mode</label>
+            <label><input type="checkbox" id="showVector" checked> Show Vector</label>
+        </div>
+        
+        <div class="checkbox-row">
+            <label><input type="checkbox" id="showDet"> Show Determinant</label>
+            <label><input type="checkbox" id="showEigen"> Show Eigenvectors</label>
+            <label><input type="checkbox" id="showInverse"> Show Inverse</label>
+        </div>
+        
+        <button id="resetBtn">Reset Matrix</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
